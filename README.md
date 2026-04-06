@@ -18,6 +18,7 @@ RECREATE Object safety_case__c (
     label('Safety Case'),
     active(true)
 )
+```
 
 ## Links
 
