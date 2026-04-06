@@ -1,0 +1,41 @@
+{
+  "name": "veeva-mdl",
+  "displayName": "Veeva Vault MDL for VSCode",
+  "description": "Syntax highlighting and tooling for Veeva Vault MDL (Metadata Definition Language).",
+  "version": "1.0.0",
+  "publisher": "przemkeu",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Programming Languages"],
+  "keywords": ["veeva", "mdl", "vault", "metadata"],
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/veeva-mdl-extension"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "mdl",
+        "aliases": ["MDL", "Veeva MDL"],
+        "extensions": [".mdl"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "mdl",
+        "scopeName": "source.mdl",
+        "path": "./syntaxes/veeva-mdl.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "mdl",
+        "path": "./snippets/mdl-snippets.json"
+      }
+    ]
+  }
+}

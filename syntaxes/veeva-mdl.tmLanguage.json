@@ -1,0 +1,137 @@
+{
+  "scopeName": "source.mdl",
+  "name": "Veeva Vault MDL",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#keywords" },
+    { "include": "#components" },
+    { "include": "#subcomponents" },
+    { "include": "#attributes" },
+    { "include": "#strings" },
+    { "include": "#numbers" },
+    { "include": "#booleans" },
+    { "include": "#delimiters" }
+  ],
+
+  "repository": {
+
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.mdl",
+          "match": "//.*$"
+        },
+        {
+          "name": "comment.block.mdl",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.mdl",
+          "match": "\\b(CREATE|RECREATE|ALTER|DROP|RENAME|ADD|REMOVE|MODIFY|ENABLE|DISABLE)\\b"
+        },
+        {
+          "name": "keyword.control.conditional.mdl",
+          "match": "\\b(IF EXISTS|IF NOT EXISTS)\\b"
+        },
+        {
+          "name": "keyword.other.mdl",
+          "match": "\\b(TO|FROM|WHERE|SET|IN|WITH)\\b"
+        }
+      ]
+    },
+
+    "components": {
+      "patterns": [
+        {
+          "name": "support.type.component.mdl",
+          "match": "\\b(Object|Field|Objectlifecycle|Workflow|Picklist|Picklistentry|Docfield|Documentaction|Recordaction|Recordtrigger|Pagelayout|Notificationtemplate|Userdefinedclass|Userrole|Usergroup|Tab|Dashboard|Report|Reporttype|Objecttype|Objectaction|Documentlifecycle|Documenttype|Binderlifecycle|Bindertype|Securitypolicy|Applicationrole|Application|Overlay|Translation|Layout|Form|Section|View|Sharedcomponent|Integration|Connection|Sdkconfiguration|Job|Jobdefinition)\\b"
+        },
+
+        {
+          "name": "entity.name.component.custom.mdl",
+          "match": "\\b[a-z0-9_]+__c\\b"
+        },
+
+        {
+          "name": "entity.name.component.standard.mdl",
+          "match": "\\b[A-Z][A-Za-z0-9_]*\\b"
+        }
+      ]
+    },
+
+    "subcomponents": {
+      "patterns": [
+        {
+          "name": "entity.name.section.mdl",
+          "match": "\\b(fields|field_layout|related_objects|lifecycle_states|states|transitions|actions|entries|steps|roles|permissions|pages|sections|columns|views)\\b(?=\\s*\\()"
+        }
+      ]
+    },
+
+    "attributes": {
+      "patterns": [
+        {
+          "name": "entity.name.function.attribute.mdl",
+          "match": "\\b[a-z_][a-z0-9_]*(?=\\()"
+        }
+      ]
+    },
+
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.single.mdl",
+          "begin": "'",
+          "end": "'",
+          "patterns": [
+            {
+              "name": "constant.character.escape.mdl",
+              "match": "\\\\."
+            }
+          ]
+        }
+      ]
+    },
+
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.mdl",
+          "match": "\\b\\d+(\\.\\d+)?\\b"
+        }
+      ]
+    },
+
+    "booleans": {
+      "patterns": [
+        {
+          "name": "constant.language.boolean.mdl",
+          "match": "\\b(true|false)\\b"
+        }
+      ]
+    },
+
+    "delimiters": {
+      "patterns": [
+        {
+          "name": "punctuation.section.parens.begin.mdl",
+          "match": "\\("
+        },
+        {
+          "name": "punctuation.section.parens.end.mdl",
+          "match": "\\)"
+        },
+        {
+          "name": "punctuation.separator.comma.mdl",
+          "match": ","
+        }
+      ]
+    }
+  }
+}
