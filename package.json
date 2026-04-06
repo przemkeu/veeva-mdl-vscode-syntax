@@ -10,7 +10,6 @@
   },
   "categories": ["Programming Languages"],
   "keywords": ["veeva", "mdl", "vault", "metadata"],
-  "icon": "images/icon.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/your-org/veeva-mdl-extension"
@@ -29,12 +28,6 @@
         "language": "mdl",
         "scopeName": "source.mdl",
         "path": "./syntaxes/veeva-mdl.tmLanguage.json"
-      }
-    ],
-    "snippets": [
-      {
-        "language": "mdl",
-        "path": "./snippets/mdl-snippets.json"
       }
     ]
   }
