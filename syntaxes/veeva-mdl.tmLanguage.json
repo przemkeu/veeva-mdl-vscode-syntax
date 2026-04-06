@@ -18,6 +18,10 @@
     "comments": {
       "patterns": [
         {
+          "name": "comment.line.number-sign.mdl",
+          "match": "#.*$"
+        },
+        {
           "name": "comment.line.double-slash.mdl",
           "match": "//.*$"
         },
